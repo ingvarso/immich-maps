@@ -1,0 +1,23 @@
+{
+  "version": 8,
+  "name": "Kartverket Topo",
+  "sources": {
+    "kartverket": {
+      "type": "raster",
+      "tiles": [
+        "https://cache.kartverket.no/v1/wmts/1.0.0/topo/default/webmercator/{z}/{y}/{x}.png"
+      ],
+      "tileSize": 256,
+      "attribution": "© Kartverket"
+    }
+  },
+  "layers": [
+    {
+      "id": "kartverket-topo",
+      "type": "raster",
+      "source": "kartverket",
+      "minzoom": 0,
+      "maxzoom": 18
+    }
+  ]
+}
